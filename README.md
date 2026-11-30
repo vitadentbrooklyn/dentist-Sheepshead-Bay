@@ -16,7 +16,7 @@
 <h1 class="heading-element" dir="auto" tabindex="-1">About Us:</h1>
 <a href="https://github.com/mynjdentists/My-New-Jersey-Dentist#about-us" aria-label="Permalink: About Us:"></a></div>
 <p><a href="https://www.vitadentbrooklyn.com/">VITAdent Brooklyn Dental Group</a> is a modern, full-service dental practice located directly on Avenue X in Sheepshead Bay, Brooklyn (11235). As a trusted local dentist on Avenue X, we provide comprehensive general, cosmetic, restorative, pediatric, and <a href="https://www.vitadentbrooklyn.com/emergency-dentistry/">emergency dental care</a> using advanced technology, including digital X-rays, CBCT 3D imaging, and intraoral scanning for precise, comfortable treatment.</p>
-<p>Our services include routine cleanings, fillings, crowns, veneers, <a href="https://www.vitadentbrooklyn.com/implant-dentistry/">dental implants</a>, Invisalign, dentures, extractions, and same-day emergency dentistry. Led by board-certified and highly trained general dentist Dr. Levin, our team delivers high-quality, personalized care for patients throughout Sheepshead Bay, Homecrest, Madison, Gravesend, Marine Park, and surrounding Brooklyn neighborhoods.</p>
+<p>Our services include routine cleanings, fillings, crowns, veneers, <a href="https://www.vitadentbrooklyn.com/implant-dentistry/">dental implants</a>, Invisalign, dentures, extractions, and same-day emergency dentistry. Led by highly trained general dentist Dr. Levin, our team delivers high-quality, personalized care for patients throughout Sheepshead Bay, Homecrest, Madison, Gravesend, Marine Park, and surrounding Brooklyn neighborhoods.</p>
 <p>Whether you're looking for a family dentist, cosmetic dentist, implant dentist, or emergency dentist near Avenue X, VITAdent offers exceptional care in a modern, welcoming environment. Visit our <a href="https://www.google.com/maps?cid=13323282955090773557">dental office</a> for the highest quality dental care from the best dentist in Sheepshead Bay and the Madison area.</p>
 <div dir="auto">
 <h1 class="heading-element" dir="auto" tabindex="-1">Practice Areas:</h1>
@@ -66,7 +66,7 @@
 <div dir="auto">
 <h1 class="heading-element" dir="auto" tabindex="-1">Opening Hours:</h1>
 <a href="https://github.com/mynjdentists/My-New-Jersey-Dentist#opening-hours" aria-label="Permalink: Opening Hours:"></a></div>
-<p dir="auto">Mon-Fri: 10am - 7pm<br>Sat: 10am - 5pm<br>Sun: 9am - 1pm</p>
+<p dir="auto">Mon-Fri: 10am - 7pm<br>Sat: 10am - 5pm<br>Sun: Closed</p>
 <p dir="auto"></p>
 <div dir="auto">
 <h2 class="heading-element" dir="auto" tabindex="-1">Payment:</h2>
@@ -104,7 +104,6 @@
 <p><a href="https://www.yelp.com/biz/vitadent-brooklyn-dental-group-brooklyn">https://www.yelp.com/biz/vitadent-brooklyn-dental-group-brooklyn</a></p>
 <p><a href="https://www.tumblr.com/vitadentbrooklyn">https://www.tumblr.com/vitadentbrooklyn</a></p>
 <p><a href="https://www.pinterest.com/vitadentbrooklyn/">https://www.pinterest.com/vitadentbrooklyn/</a></p>
-<p><a href="https://www.flickr.com/people/203936052@N07/">https://www.flickr.com/people/203936052@N07/</a></p>
 <p><a href="https://www.tiktok.com/@vitadentbrooklyn">https://www.tiktok.com/@vitadentbrooklyn</a></p>
 <p><a href="https://jpcdn.it/img/ddf0614622daa088cc514ac4213ed27e.jpg"><img src="https://jpcdn.it/img/small/ddf0614622daa088cc514ac4213ed27e.jpg" border="0" alt="vitadentbrooklyndentistofficeexterior2220avenuex.jpg" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
 <p dir="auto"></p>
